@@ -1,0 +1,67 @@
+{
+  "family": "MyScript",
+  "version": "1.000",
+  "designer": "",
+  "vendor_id": "NONE",
+  "copyright": "",
+  "weights": [
+    {
+      "name": "Light",
+      "class": 300,
+      "stem": 52
+    },
+    {
+      "name": "Regular",
+      "class": 400,
+      "stem": 70
+    },
+    {
+      "name": "Bold",
+      "class": 700,
+      "stem": 112
+    }
+  ],
+  "italic": {
+    "enabled": false,
+    "angle": 0
+  },
+  "formats": [
+    "ttf",
+    "otf",
+    "woff2"
+  ],
+  "metrics": {
+    "cap": 700,
+    "xheight": 430,
+    "ascender": 760,
+    "descender": -260,
+    "line_ascent": 950,
+    "line_descent": -300
+  },
+  "style": {
+    "contrast": 0.8,
+    "contrast_heavy": 0.7,
+    "round_squareness": 2.0,
+    "counter_squareness": 2.0,
+    "corner_softness": 0,
+    "corner_softness_heavy": 0,
+    "width": 1.0,
+    "spacing": 0.7,
+    "kerning": false
+  },
+  "specimen": {
+    "sample": "Sphinx of black quartz, judge my vow",
+    "waterfall": "Hamburgefonstiv 2026",
+    "tagline": "Broad-nib Script",
+    "ink": "#2b1d14",
+    "paper": "#f7efe2",
+    "accent": "#9c2f2f"
+  },
+  "genre": "script",
+  "script": {
+    "nib_angle": 35,
+    "hairline": 0.12,
+    "slant": 10,
+    "width": 1.0
+  }
+}

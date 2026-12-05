@@ -1,0 +1,70 @@
+{
+  "family": "MyDidone",
+  "version": "1.000",
+  "designer": "",
+  "vendor_id": "NONE",
+  "copyright": "",
+  "weights": [
+    {
+      "name": "Regular",
+      "class": 400,
+      "stem": 96
+    },
+    {
+      "name": "Medium",
+      "class": 500,
+      "stem": 118
+    },
+    {
+      "name": "Bold",
+      "class": 700,
+      "stem": 150
+    },
+    {
+      "name": "Black",
+      "class": 900,
+      "stem": 185
+    }
+  ],
+  "italic": {
+    "enabled": true,
+    "angle": 12
+  },
+  "formats": [
+    "ttf",
+    "otf",
+    "woff2"
+  ],
+  "metrics": {
+    "cap": 700,
+    "xheight": 470,
+    "ascender": 750,
+    "descender": -220,
+    "line_ascent": 930,
+    "line_descent": -250
+  },
+  "style": {
+    "contrast": 0.32,
+    "contrast_heavy": 0.24,
+    "round_squareness": 2.0,
+    "counter_squareness": 2.15,
+    "corner_softness": 0,
+    "corner_softness_heavy": 0,
+    "width": 0.95,
+    "spacing": 1.06,
+    "kerning": true
+  },
+  "specimen": {
+    "sample": "The quick brown fox jumps over the lazy dog.",
+    "waterfall": "Hamburgefonstiv 2026",
+    "tagline": "Geometric Sans",
+    "ink": "#14213d",
+    "paper": "#ffffff",
+    "accent": "#2a9d8f"
+  },
+  "genre": "serif",
+  "serif": {
+    "style": "hairline",
+    "a_form": "double"
+  }
+}

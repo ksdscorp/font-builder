@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+work/
+out/
+site/
+*.zip
+.DS_Store

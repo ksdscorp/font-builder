@@ -1,0 +1,66 @@
+{
+  "family": "MySans",
+  "version": "1.000",
+  "designer": "",
+  "vendor_id": "NONE",
+  "copyright": "",
+  "weights": [
+    {
+      "name": "Light",
+      "class": 300,
+      "stem": 72
+    },
+    {
+      "name": "Regular",
+      "class": 400,
+      "stem": 92
+    },
+    {
+      "name": "Medium",
+      "class": 500,
+      "stem": 112
+    },
+    {
+      "name": "Bold",
+      "class": 700,
+      "stem": 152
+    }
+  ],
+  "italic": {
+    "enabled": true,
+    "angle": 11
+  },
+  "formats": [
+    "ttf",
+    "otf",
+    "woff2"
+  ],
+  "metrics": {
+    "cap": 700,
+    "xheight": 500,
+    "ascender": 750,
+    "descender": -220,
+    "line_ascent": 930,
+    "line_descent": -250
+  },
+  "style": {
+    "contrast": 0.82,
+    "contrast_heavy": 0.72,
+    "round_squareness": 2.5,
+    "counter_squareness": 2.9,
+    "corner_softness": 0,
+    "corner_softness_heavy": 2,
+    "width": 0.94,
+    "spacing": 1.06,
+    "kerning": true
+  },
+  "specimen": {
+    "sample": "The quick brown fox jumps over the lazy dog.",
+    "waterfall": "Hamburgefonstiv 2026",
+    "tagline": "Geometric Sans",
+    "ink": "#14213d",
+    "paper": "#ffffff",
+    "accent": "#2a9d8f"
+  },
+  "genre": "sans"
+}

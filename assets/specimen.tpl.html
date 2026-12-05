@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__FAMILY__ specimen</title>
+<style>
+/* VOICE: confident type-foundry specimen, few words, the letters do the talking
+   IDEA: a printed type specimen sheet, bands of ink, cream and signal orange
+   PICTURE: the family name itself set huge in Black, the tester is the working picture
+   COLOUR and TYPE: ink, paper and one accent from config; everything set in the family itself
+   LAYOUT: full-width bands stacked like specimen pages: hero, tester, weights, glyphs, numbers */
+__FONTFACES__
+:root{color-scheme:light dark;--ink:__INK__;--cream:__PAPER__;--or:__ACCENT__;--bg:light-dark(__PAPER__,__INK__);--fg:light-dark(__INK__,__PAPER__);--mute:light-dark(#6b6259,#a39a90);--line:light-dark(#d8c9b8,#2e2c2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 TS,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h2{font:800 clamp(28px,4vw,44px)/1.05 TS,sans-serif;margin:0 0 20px;text-wrap:balance}
+.lab{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.hero .ghost{position:absolute;inset:auto 0 -8% 0;font:900 clamp(120px,22vw,320px)/.8 TS;color:#232120;white-space:nowrap;pointer-events:none;user-select:none}
+.hero .wrap{position:relative;display:grid;gap:18px}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;font-size:14px;color:#cdbfaf}
+.name{font:900 clamp(52px,12.5vw,176px)/.92 TS;letter-spacing:-.01em;margin:clamp(20px,5vw,60px) 0 0;overflow-wrap:anywhere}
+.name em{font-style:italic;color:var(--or)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{background:var(--or);color:#fff;border-radius:99px;padding:6px 18px;font:700 clamp(15px,1.6vw,20px)/1.3 TS}
+</style>
+<header class="band hero">
+  <div class="ghost" aria-hidden="true">__GHOST__</div>
+  <div class="wrap">
+    <div class="meta"><span>__META1__</span><span>__META2__</span></div>
+    <h1 class="name">__FAMILY__</h1>
+    <div class="pills"><span class="pill">__TAGLINE__</span><span class="pill">__RANGE__</span></div>
+  </div>
+</header>
+
+<style>
+.tester{background:var(--cream);color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-bottom:18px}
+.seg{display:flex;flex-wrap:wrap;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.seg button{font:600 15px TS;background:transparent;color:var(--ink);border:0;padding:0 14px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.ctl label{display:flex;gap:10px;align-items:center;font-size:15px}
+input[type=range]{accent-color:var(--or);width:180px;min-height:44px}
+button:focus-visible,input:focus-visible,[contenteditable]:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+#t{font-family:TS;line-height:1.02;outline:none;min-height:1.1em;overflow-wrap:anywhere;border-top:2px solid var(--ink);padding-top:18px}
+</style>
+<section class="band tester" aria-labelledby="h-t">
+  <div class="wrap">
+    <h2 id="h-t">Type anything</h2>
+    <div class="ctl">
+      <div class="seg" id="wseg" role="group" aria-label="Weight"></div>
+      <div class="seg" role="group" aria-label="Style"><button id="up" aria-pressed="true">Upright</button><button id="it" aria-pressed="false">Italic</button></div>
+      <label>Size <input id="sz" type="range" min="24" max="220" value="120"><span id="szv">120px</span></label>
+    </div>
+    <div id="t" contenteditable="true" spellcheck="false">__SAMPLE__</div>
+  </div>
+</section>
+
+<style>
+.wf{display:grid}
+.wf div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}
+.wf span:last-child{font-size:clamp(26px,4.4vw,56px);line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.wf div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="band" aria-labelledby="h-w">
+  <div class="wrap">
+    <h2 id="h-w">__NSTYLES__ styles, one family</h2>
+    <div class="wf" id="wf"></div>
+  </div>
+</section>
+
+<style>
+.dark{background:var(--ink);color:var(--cream)}
+.big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
+.big .aa{font:900 clamp(140px,24vw,330px)/.85 TS;color:var(--or)}
+.big .alpha{font:800 clamp(26px,3.6vw,46px)/1.25 TS}
+@media(max-width:700px){.big{grid-template-columns:1fr}}
+</style>
+<section class="band dark" aria-labelledby="h-a">
+  <div class="wrap big">
+    <div class="aa" aria-hidden="true">Aa</div>
+    <div>
+      <h2 id="h-a" style="color:var(--cream)">Alphabet</h2>
+      <div class="alpha">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.nums{background:var(--or);color:#fff}
+.nums .row{font:900 clamp(64px,14vw,190px)/.95 TS;overflow-wrap:anywhere}
+.nums .sym{font:800 clamp(28px,4vw,52px)/1.3 TS;margin-top:18px;overflow-wrap:anywhere}
+</style>
+<section class="band nums" aria-label="Numerals and symbols">
+  <div class="wrap">
+    <div class="row">0123456789</div>
+    <div class="sym">%‰$€£¥¢&amp;@?!¡¿©®™§¶#*+×÷=≠≤≥≈∞←↑→↓↗↘«»‹›„“”‘’…•</div>
+  </div>
+</section>
+
+<style>
+.gtop{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.grid button{aspect-ratio:1;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent;color:var(--fg);font:500 30px TS;cursor:pointer;min-height:44px}
+.grid button:hover,.grid button[aria-pressed=true]{background:var(--or);color:#fff}
+.zoom{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;margin-bottom:20px}
+.zoom .g{font:400 clamp(110px,16vw,200px)/1 TS;min-width:1.2em;text-align:center;border:2px solid var(--fg);border-radius:16px;padding:10px 24px}
+</style>
+<section class="band" aria-labelledby="h-g">
+  <div class="wrap">
+    <div class="gtop"><h2 id="h-g">All glyphs</h2><span class="lab" id="gcount"></span></div>
+    <div class="zoom"><div class="g" id="zg">R</div><div><div style="font:800 24px TS" id="zn">U+0052</div><div class="lab">Click any glyph to enlarge it. It follows the weight and style chosen above.</div></div></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.ft{border-top:1px solid var(--line)}
+.ft p{max-width:70ch;margin:0 0 10px}
+</style>
+<footer class="band ft">
+  <div class="wrap">
+    <p><b>Coverage:</b> Basic Latin, Latin-1, Latin Extended-A (including Ș Ț), numerals, punctuation, currency, math, arrows, superiors and fractions. Basic kerning included.</p>
+    <p class="lab">__FOOTNOTE__</p>
+  </div>
+</footer>
+
+<script>
+{
+const CH=__CHARS__;
+const W=__WLIST__;
+const HASIT=__HASIT__;
+let wt=W[W.length-1][0],ital=false;
+const t=document.getElementById('t'),zg=document.getElementById('zg'),grid=document.getElementById('grid');
+const apply=()=>{t.style.fontWeight=wt;t.style.fontStyle=ital?'italic':'normal';zg.style.fontWeight=wt;zg.style.fontStyle=ital?'italic':'normal';grid.style.fontWeight=wt;grid.style.fontStyle=ital?'italic':'normal';
+  document.querySelectorAll('#wseg button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===wt));
+  document.getElementById('up').setAttribute('aria-pressed',!ital);document.getElementById('it').setAttribute('aria-pressed',ital);};
+const seg=document.getElementById('wseg');
+seg.innerHTML=W.map(([w,n])=>`<button data-w="${w}">${n}</button>`).join('');
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b){wt=+b.dataset.w;apply();}});
+document.getElementById('up').onclick=()=>{ital=false;apply()};
+document.getElementById('it').onclick=()=>{ital=true;apply()};
+const sz=document.getElementById('sz'),szv=document.getElementById('szv');
+const setSz=()=>{t.style.fontSize=sz.value+'px';szv.textContent=sz.value+'px'};sz.oninput=setSz;setSz();
+document.getElementById('wf').innerHTML=W.flatMap(([w,n])=>HASIT?[[w,n,false],[w,n,true]]:[[w,n,false]]).map(([w,n,i])=>
+  `<div><span class="lab">${n}${i?' Italic':''}</span><span style="font-weight:${w};font-style:${i?'italic':'normal'}">__WATERFALLJS__</span></div>`).join('');
+const chars=[...CH];
+document.getElementById('gcount').textContent=chars.length+' glyphs';
+const esc=c=>c.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+grid.innerHTML=chars.map(c=>`<button aria-label="${'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')}">${esc(c)}</button>`).join('');
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;grid.querySelectorAll('[aria-pressed]').forEach(x=>x.removeAttribute('aria-pressed'));b.setAttribute('aria-pressed','true');zg.textContent=b.textContent;document.getElementById('zn').textContent=b.getAttribute('aria-label');});
+if(!HASIT)document.getElementById('it').parentElement.style.display='none';
+apply();
+}
+</script>
+</body>
+</html>
