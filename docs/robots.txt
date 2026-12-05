@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksdscorp.github.io/font-builder/sitemap.xml

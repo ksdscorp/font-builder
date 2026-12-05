@@ -1,8 +1,11 @@
-# font-builder
+# font-builder: Font Builder Skill for Claude (AI font generator)
 
-A Claude skill that designs and builds an **original font family** from a short
-conversation: pick a genre, a name and a few style traits, and get real font files
-(TTF, OTF, WOFF2) plus an interactive specimen page.
+**font-builder** is a free, open-source **Claude skill** that designs and builds an
+**original font family** from a short conversation. Pick a genre (sans, serif or
+script), a name and a few style traits, and get real font files (**TTF, OTF, WOFF2**)
+plus an interactive specimen page.
+
+**Website and live demo:** https://ksdscorp.github.io/font-builder/
 
 ![Preview of the five genres](docs/preview.png)
 
